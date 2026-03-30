@@ -1,0 +1,39 @@
+{
+  "name": "kaido-lang",
+  "displayName": "KAIDO — Langage français pour les maths",
+  "description": "Coloration syntaxique pour le langage de programmation KAIDO (.kaido)",
+  "version": "1.0.0",
+  "publisher": "one-DHia",
+  "icon": "icon.png",
+  "engines": { "vscode": "^1.74.0" },
+  "categories": ["Programming Languages"],
+  "keywords": ["kaido", "français", "mathématiques", "langage"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/one-DHias/kaido"
+  },
+  "contributes": {
+    "languages": [
+      {
+        "id": "kaido",
+        "aliases": ["KAIDO", "kaido"],
+        "extensions": [".kaido"],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "kaido",
+        "scopeName": "source.kaido",
+        "path": "./syntaxes/kaido.tmLanguage.json"
+      }
+    ],
+    "snippets": [
+      {
+        "language": "kaido",
+        "path": "./snippets/kaido.json"
+      }
+    ],
+    "themes": []
+  }
+}

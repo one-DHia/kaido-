@@ -1,0 +1,71 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "KAIDO",
+  "scopeName": "source.kaido",
+  "patterns": [
+    { "include": "#commentaires" },
+    { "include": "#chaines" },
+    { "include": "#nombres" },
+    { "include": "#booleens" },
+    { "include": "#mots_cles_structure" },
+    { "include": "#mots_cles_logique" },
+    { "include": "#mots_cles_import" },
+    { "include": "#constantes" },
+    { "include": "#fonctions_natives" },
+    { "include": "#operateurs" },
+    { "include": "#identifiants" }
+  ],
+  "repository": {
+    "commentaires": {
+      "name": "comment.line.number-sign.kaido",
+      "match": "#.*$"
+    },
+    "chaines": {
+      "name": "string.quoted.double.kaido",
+      "begin": "\"",
+      "end": "\"",
+      "patterns": [
+        {
+          "name": "variable.other.interpolation.kaido",
+          "match": "\\{[^}]+\\}"
+        }
+      ]
+    },
+    "nombres": {
+      "name": "constant.numeric.kaido",
+      "match": "\\b\\d+(\\.\\d+)?\\b"
+    },
+    "booleens": {
+      "name": "constant.language.boolean.kaido",
+      "match": "\\b(vrai|faux)\\b"
+    },
+    "mots_cles_structure": {
+      "name": "keyword.control.kaido",
+      "match": "\\b(soit|fonction|pour|allant|de|a|faire|fin|si|sinon|retourner|tant|que|casser|continuer|essayer|attraper|type|inclure)\\b"
+    },
+    "mots_cles_logique": {
+      "name": "keyword.operator.logical.kaido",
+      "match": "\\b(et|ou|non)\\b"
+    },
+    "mots_cles_import": {
+      "name": "keyword.other.import.kaido",
+      "match": "\\b(importer|depuis|utiliser|comme)\\b"
+    },
+    "constantes": {
+      "name": "constant.language.kaido",
+      "match": "\\b(pi|e|inf)\\b"
+    },
+    "fonctions_natives": {
+      "name": "support.function.kaido",
+      "match": "\\b(afficher|racine|abs|exp|log|ln|sin|cos|tan|arcsin|arccos|arctan|sol|plafond|arrondir|max|min|somme|longueur|ajouter|supprimer|inverser|trier|trier_par|sequence|entier|decimal|texte|entree|derivee|integrale|tracer|appliquer|filtrer|reduire|erreur)\\b"
+    },
+    "operateurs": {
+      "name": "keyword.operator.kaido",
+      "match": "(==|!=|<=|>=|[=+\\-*/^<>%])"
+    },
+    "identifiants": {
+      "name": "variable.other.kaido",
+      "match": "\\b[a-zA-Z_][a-zA-Z0-9_]*\\b"
+    }
+  }
+}

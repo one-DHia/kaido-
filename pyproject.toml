@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "kaido"
+version = "4.0.0"
+description = "Langage de programmation en français pour les mathématiques"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "Dhiano", email = "" }
+]
+keywords = ["langage", "français", "mathématiques", "programmation", "interpreteur"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Natural Language :: French",
+    "Topic :: Education",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+requires-python = ">=3.8"
+dependencies = []
+
+[project.optional-dependencies]
+graphiques = ["matplotlib", "numpy"]
+
+[project.urls]
+Homepage = "https://github.com/one-DHia/kaido-"
+Repository = "https://github.com/one-DHia/kaido-"
+
+[project.scripts]
+kaido = "kaido_pkg.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["kaido_pkg*"]

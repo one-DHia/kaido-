@@ -1,0 +1,82 @@
+{
+  "Fonction simple": {
+    "prefix": "fonction",
+    "body": ["fonction ${1:nom}(${2:x}) = ${3:expression}"],
+    "description": "Définir une fonction simple"
+  },
+  "Fonction bloc": {
+    "prefix": "fonctionb",
+    "body": [
+      "fonction ${1:nom}(${2:x}) faire",
+      "\t${3:# code}",
+      "\tretourner ${4:resultat}",
+      "fin"
+    ],
+    "description": "Définir une fonction multi-lignes"
+  },
+  "Boucle pour": {
+    "prefix": "pour",
+    "body": [
+      "pour ${1:i} allant de ${2:1} a ${3:10} faire",
+      "\t${4:# code}",
+      "fin"
+    ],
+    "description": "Boucle pour"
+  },
+  "Tant que": {
+    "prefix": "tantque",
+    "body": [
+      "tant que ${1:condition} faire",
+      "\t${2:# code}",
+      "fin"
+    ],
+    "description": "Boucle tant que"
+  },
+  "Si sinon": {
+    "prefix": "si",
+    "body": [
+      "si ${1:condition} faire",
+      "\t${2:# code}",
+      "sinon",
+      "\t${3:# code}",
+      "fin"
+    ],
+    "description": "Condition si/sinon"
+  },
+  "Type struct": {
+    "prefix": "type",
+    "body": [
+      "type ${1:Nom} faire",
+      "\t${2:champ1}",
+      "\t${3:champ2}",
+      "fin"
+    ],
+    "description": "Définir un type (struct)"
+  },
+  "Essayer attraper": {
+    "prefix": "essayer",
+    "body": [
+      "essayer",
+      "\t${1:# code}",
+      "attraper ${2:erreur}",
+      "\tafficher(\"Erreur : {${2:erreur}}\")",
+      "fin"
+    ],
+    "description": "Gestion d'erreurs"
+  },
+  "Importer": {
+    "prefix": "importer",
+    "body": ["importer ${1:module} comme ${2:alias}"],
+    "description": "Importer une bibliothèque Python"
+  },
+  "Depuis utiliser": {
+    "prefix": "depuis",
+    "body": ["depuis ${1:module} utiliser ${2:fonction}"],
+    "description": "Importer des fonctions spécifiques"
+  },
+  "Tracer graphique": {
+    "prefix": "tracer",
+    "body": ["tracer(${1:f}, ${2:-10}, ${3:10})"],
+    "description": "Tracer un graphique"
+  }
+}
